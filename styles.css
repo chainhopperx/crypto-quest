@@ -1,0 +1,83 @@
+body {
+    background-color: #0a0a0a; /* Pitch-black crypto void */
+    color: #00ff9f; /* Neon green – electric and sharp */
+    font-family: 'Courier New', monospace; /* Hacker vibe font */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 700px; /* Wider for epic storytelling */
+    padding: 20px;
+    border: 3px solid #ffd700; /* Gold frame – Bitcoin swagger */
+    border-radius: 12px;
+    background: rgba(10, 10, 10, 0.85); /* Dark, semi-transparent depth */
+    box-shadow: 0 0 25px #00ff9f, 0 0 50px #ff00ff; /* Dual neon glow */
+    text-align: center;
+}
+
+.title {
+    font-size: 2.8em;
+    text-shadow: 0 0 15px #ff00ff, 0 0 30px #00ff9f; /* Magenta-green glow stack */
+    margin-bottom: 15px;
+}
+
+.intro, .score {
+    font-size: 1.3em;
+    color: #ffd700; /* Gold for that rich vibe */
+    margin: 15px 0;
+    letter-spacing: 1px;
+}
+
+.story-box {
+    background: #1a1a1a; /* Dark panel for contrast */
+    padding: 20px;
+    border: 2px dashed #00ff9f; /* Neon dashed – cyber edge */
+    border-radius: 10px;
+    margin: 25px 0;
+    font-size: 1.2em;
+    line-height: 1.6;
+    text-align: left;
+    box-shadow: inset 0 0 10px #ff00ff; /* Inner magenta glow */
+}
+
+.choice-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.action-button, .choice-button {
+    background: linear-gradient(45deg, #ff00ff, #ff4d4d); /* Magenta to red gradient */
+    color: #0a0a0a; /* Black text for punch */
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.3em;
+    cursor: pointer;
+    border-radius: 8px;
+    box-shadow: 0 0 15px #ff00ff, 0 0 25px #ffd700; /* Glow stack */
+    transition: all 0.3s ease; /* Smooth hover */
+    font-weight: bold;
+}
+
+.action-button:hover, .choice-button:hover {
+    box-shadow: 0 0 30px #ffd700, 0 0 50px #ff00ff; /* Amplified glow */
+    transform: scale(1.1); /* Pop-out effect */
+}
+
+.chaos-toggle {
+    margin: 15px 0;
+    color: #ffd700; /* Gold label */
+    font-size: 1.2em;
+}
+
+#restart {
+    background: linear-gradient(45deg, #00ff9f, #00ccff); /* Green to cyan – fresh restart */
+    box-shadow: 0 0 15px #00ff9f;
+}
